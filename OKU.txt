@@ -1,0 +1,9 @@
+BİLGİSAYARDA ÇALIŞTIRMA
+1) Node.js kur (nodejs.org, LTS).
+2) Bu klasörde terminal aç:  npm install   sonra   npm start
+3) Tarayıcıda: http://localhost:3000
+Aynı Wi-Fi'deki telefon: http://BILGISAYARIN-IP-ADRESI:3000
+
+İNTERNETE AÇMA
+Klasörü GitHub'a yükle, Render gibi bir Node barındırma hizmetinde "Web Service" oluştur.
+Build komutu: npm install    Start komutu: npm start
